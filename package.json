@@ -1,0 +1,10 @@
+{
+  "name": "rnp-repro",
+  "type": "module",
+  "dependencies": {
+    "react-native-permissions": "5.4.4"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
